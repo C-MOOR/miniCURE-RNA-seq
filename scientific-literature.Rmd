@@ -62,6 +62,23 @@ ottrpal::include_slide("https://docs.google.com/presentation/d/1uuuAbg_rcfCVohaV
 
 ## Lab Activity: Scientific Literature
 
+### Purpose
+
+The following activity will have you read, analyze, and interpret a primary literature article to prepare you for finding and understanding primary sources for your research project. 
+
+### Learning Objectives
+
+1. Identify primary and secondary sources.
+1. Find sources for your project.
+1. Extract and summarize the main findings from a primary research article.
+1. Evaluate and analyze a research result within the broader scientific community, using primary literature as a source
+
+### Introduction
+
+Scientific discoveries build upon a body of past research demonstrated over the years through a vast library of research projects created and peer-reviewed by the scientific community. When scientists complete a study, they present their rationale, methods, results, and interpretation in primary articles for other scientists to read, comment upon, and create new experiments from. 
+
+It's important to understand the current body of research on your topic to avoid reinventing the wheel or exploring something that is unproductive. Scientific literature is formatted in a very specific way and uses language that is jargon-heavy compared to everyday texts. Here we will get accustomed to approaching a primary article and dissect its different parts through an article that demonstrates the use of Drosophila melanogaster as a model organism for studying insulin resistance. 
+
 ### Instructions
 
 Follow your instructor’s instructions  and answer the following questions with your group. In your responses, properly paraphrase (do not copy/paste or inappropriately paraphrase).  To receive credit, you must use your own words and sentence structure.  Using the same sentence structure (and changing a few words only) is considered plagiarism.
