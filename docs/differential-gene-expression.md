@@ -14,10 +14,11 @@ The purpose of this tutorial is to start asking questions about differential gen
 
 ### Learning Objectives
 
-1. Use R to analyze Gene Sets
 1. Describe Differential Expression Analysis
-1. Create and analyze histograms from HTSeq files
 1. Calculate Differential Gene Expression in real scientific data
+1. Interpret differential expression analysis results and identify significantly different genes
+1. Use R to analyze Gene Sets
+1. Examine gene expression of a single gene across different samples
 
 ### Introduction
 

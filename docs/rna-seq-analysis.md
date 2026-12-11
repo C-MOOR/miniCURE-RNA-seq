@@ -11,8 +11,9 @@ In this pre-lab, students learn about RNA-sequencing so that we can take a close
 ### Learning Objectives
 
 1. Compare and contrast the genome and the transcriptome
-1. Describe the steps involved in RNA-seq
 1. Define bioinformatics and its role in biology
+1. Describe the steps involved in RNA-seq
+1. Describe the relationship between read counts, gene expression, and/or RNA-seq
 
 ### Introduction
 
@@ -116,7 +117,7 @@ In this lab, students will complete a tutorial on RNA-seq data and learn how to 
 
 ### Learning Objectives
 
-1. Use R to analyze HTSeq files
+1. Use R to analyze HTSeq files that contain gene expression data
 1. Create and analyze histograms from HTSeq files
 
 ### Introduction
