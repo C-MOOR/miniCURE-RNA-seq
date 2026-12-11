@@ -8,7 +8,8 @@ The purpose of this lab is to gain practice in scientific communication, project
 
 <h2>Learning Objectives</h2>
 
-1. Engage with the Scientific Process
+1. Apply the scientific process to investigate real-world problems and phenomena
+1. Create a testable hypothesis that connects gene expression to a real-world issue
 1. Communicate your findings
 1. Create an outline for further exploratory research
 1. Develop your plot images using R code
